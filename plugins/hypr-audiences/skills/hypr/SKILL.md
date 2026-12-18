@@ -8,13 +8,13 @@ description: Comando único do catálogo de audiências HYPR. Use when the user 
 Decida o modo pelo argumento:
 
 - **Sem argumento**: chame `list_categories`, mostre as categorias com nº de audiências e volume, e sugira 3 exemplos de uso: `/hypr pet`, `/hypr Financial Services`, `/hypr plano Natura dia das mães`.
-- **Começa com "plano"** (ou pede plano, proposta, recomendação para uma marca/campanha): delegue ao agente `planejador-hypr` com o resto do argumento como briefing. Ele chama `get_method` no conector, segue o método vigente e devolve plano + deck (gerado por `build_deck`). Se o agente não estiver disponível, chame `get_method` você mesmo e siga o método.
+- **Começa com "plano"** (ou pede plano, proposta, recomendação para uma marca/campanha): delegue ao agente `audience-planner` com o resto do argumento como briefing. Ele chama `get_method` no conector, segue o método vigente e devolve plano + deck (gerado por `build_deck`). Se o agente não estiver disponível, chame `get_method` você mesmo e siga o método.
 - **Qualquer outro termo**: busca rápida, abaixo.
 
 ## Busca rápida
 
 1. Chame `search_audiences` com `query` = termo, `limit` 15, `include_description` false.
-2. Se o termo for exatamente uma categoria ou subcategoria da taxonomia (ver skill planejamento-audiencias), use o filtro correspondente em vez de `query`, com `sort: volume_desc`.
+2. Se o termo for exatamente uma categoria ou subcategoria da taxonomia (ver skill audience-planning), use o filtro correspondente em vez de `query`, com `sort: volume_desc`.
 3. Se vier vazio, tente um sinônimo (PT↔EN) ou termo mais curto antes de dizer que não existe.
 4. Responda com:
    - Uma linha: "N audiências encontradas para <termo>".

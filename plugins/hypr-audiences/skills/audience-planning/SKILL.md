@@ -1,5 +1,5 @@
 ---
-name: planejamento-audiencias
+name: audience-planning
 description: This skill should be used when the user asks about HYPR audiences, audience volumes, or which audiences fit a brand, campaign or media plan, e.g. "quais audiências da HYPR servem para uma marca de ração", "qual o volume de visitantes de postos", "monta um plano de audiências", "audiências para campanha de dia das mães", "HYPR audience for banking". Teaches how to query the HYPR Audiences connector and present results the HYPR way.
 ---
 

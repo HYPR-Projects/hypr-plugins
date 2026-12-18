@@ -67,7 +67,7 @@ Regras do JSON:
 - `measurement_mode` vem de `measurement_plan.primary.mode`: "vendas" (revIQ, nota fiscal), "visitas" (geoIQ, footfall incremental) ou "marca" (askIQ, brand lift). Título, texto e passos do slide mudam sozinhos conforme o modo; só sobrescreva `measurement_title`/`measurement`/`measurement_steps` se quiser personalizar. `platform_note` deve ser o `platform_note` devolvido pelo conector (já cita só os pilares aplicáveis).
 - As primeiras `max_audience_cards` audiências por affinity ganham slide próprio; todas entram no ranking.
 - Títulos opcionais (use *asteriscos* para a palavra em azul): `cover_title`, `cover_meta`, `context_title`, `layers_title`, `layers_sub`, `ranking_title`, `platform_title`, `platform_note`, `measurement_title`, `measurement`, `measurement_label`, `measurement_steps`, `measurement_secondary`, `closing_title`, `closing_subtitle`, `audiences_sub`, `platform_sub`, `context_sub`.
-- Siga `../planejamento-audiencias/references/marca.md` em todo texto.
+- Siga `../audience-planning/references/marca.md` em todo texto.
 
 ## 2. Gerar (no servidor HYPR)
 O deck é gerado pelo próprio conector, então qualquer melhoria de layout vale na hora, sem atualizar o plugin. Duas formas, nesta ordem:
