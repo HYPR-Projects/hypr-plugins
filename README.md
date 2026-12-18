@@ -7,7 +7,7 @@
 Marketplace de plugins da HYPR para o Claude (app desktop e Claude Code). Hoje tem um plugin, **HYPR Audiences**: consulta o catálogo de audiências de localização da HYPR, mostra volumes e monta planos de audiência com deck para qualquer marca.
 Pilar: **geoIQ**.
 
-O plugin é fino. A lógica e os dados ficam no conector MCP `hypr-audiences` (repo `HYPR-Projects/hypr-audiences-mcp`). Aqui ficam o comando `/hypr`, o agente `planejador-hypr` e a skill de conhecimento.
+O plugin é fino. A lógica e os dados ficam no conector MCP `hypr-audiences` (repo `HYPR-Projects/hypr-audiences-mcp`). Aqui ficam o comando `/hypr`, o agente `audience-planner` e a skill de conhecimento.
 
 > **Repositório público.** Tudo o que entrar aqui fica visível na internet. Não coloque nomes de clientes, links de planilha nem segredos.
 
@@ -60,8 +60,8 @@ Nenhum. O conector é chamado sem login (`.mcp.json` só tem a URL). Os segredos
 ## Ajustes comuns
 - **Trocar o endereço do conector:** [.mcp.json](plugins/hypr-audiences/.mcp.json) e a URL em [deck.md](plugins/hypr-audiences/skills/hypr/references/deck.md).
 - **Comando `/hypr` (busca, categorias, plano):** [skills/hypr/SKILL.md](plugins/hypr-audiences/skills/hypr/SKILL.md).
-- **Fluxo do plano:** [agents/planejador-hypr.md](plugins/hypr-audiences/agents/planejador-hypr.md). O método vigente vem do conector (`get_method`); os arquivos `*_fallback.md` em [references/](plugins/hypr-audiences/skills/hypr/references/) só valem sem ele.
-- **Regras de marca e taxonomia:** [planejamento-audiencias/references/](plugins/hypr-audiences/skills/planejamento-audiencias/references/).
+- **Fluxo do plano:** [agents/audience-planner.md](plugins/hypr-audiences/agents/audience-planner.md). O método vigente vem do conector (`get_method`); os arquivos `*_fallback.md` em [references/](plugins/hypr-audiences/skills/hypr/references/) só valem sem ele.
+- **Regras de marca e taxonomia:** [audience-planning/references/](plugins/hypr-audiences/skills/audience-planning/references/).
 - **Publicar:** suba o `version` nos dois manifestos; sem isso, quem já instalou não recebe.
 
 ## Integrações

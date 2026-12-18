@@ -47,7 +47,7 @@ Para cada camada, uma tabela: Audiência | ID (`segment_name`) | Brand Affinity 
 
 **Próximos passos**: 3 itens curtos e concretos (ex.: validar praças no geoIQ, definir SKUs e categoria para leitura no revIQ, escolher formatos e canais do adsIQ).
 
-Antes de entregar, revise o texto contra `../../planejamento-audiencias/references/marca.md`: nada de "programático", nada de bidIQ, HYPR em caixa alta, pilares em camelCase.
+Antes de entregar, revise o texto contra `../../audience-planning/references/marca.md`: nada de "programático", nada de bidIQ, HYPR em caixa alta, pilares em camelCase.
 
 ## 5. Deck
 Ao final, gere o deck resumo seguindo `deck.md` (padrão, sem perguntar): monte o `plano.json` e chame `build_deck` no conector; entregue o link do .pptx.
